@@ -1,0 +1,22 @@
+{
+  "gesichert": [
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/91f1c4a4-9cea-49f2-a3c7-c3f047d7c085.jpg",
+      "sources": [
+        "app/src/app-meta.json"
+      ],
+      "archivdatei": "app/public/export-medien/654198c679b1-91f1c4a4-9cea-49f2-a3c7-c3f047d7c085.jpg",
+      "spielpfad": "/export-medien/654198c679b1-91f1c4a4-9cea-49f2-a3c7-c3f047d7c085.jpg"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/98218a6c-6aab-408c-91bd-e4b4891caa06.jpg",
+      "sources": [
+        "app/src/app-meta.json"
+      ],
+      "archivdatei": "app/public/export-medien/dd35d1b37883-98218a6c-6aab-408c-91bd-e4b4891caa06.jpg",
+      "spielpfad": "/export-medien/dd35d1b37883-98218a6c-6aab-408c-91bd-e4b4891caa06.jpg"
+    }
+  ],
+  "vorhandene_ersatzdateien": [],
+  "nicht_verfuegbar": []
+}
